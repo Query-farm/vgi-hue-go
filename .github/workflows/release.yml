@@ -17,7 +17,7 @@ jobs:
   ci:
     # In the template repositories a vX.Y.Z tag is a template version, not a worker
     # release, so only a manual run builds there. Forks release on every tag.
-    if: ${{ github.event_name != 'push' || !startsWith(github.repository, 'Query-farm/vgi-hue-') }}
+    if: ${{ github.event_name != 'push' || !startsWith(github.repository, 'Query-farm/vgi-starter-') }}
     uses: ./.github/workflows/ci.yml
 
   release:
