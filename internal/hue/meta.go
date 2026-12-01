@@ -22,7 +22,7 @@ import (
 const CatalogName = "hue"
 
 // SourceURL is where this worker's code lives.
-const SourceURL = "https://github.com/your-org/vgi-hue"
+const SourceURL = "https://github.com/Query-farm/vgi-hue-go"
 
 // category is one entry of the schema's vgi.categories list.
 type category struct {

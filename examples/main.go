@@ -15,7 +15,7 @@ import (
 
 	"github.com/Query-farm/vgi-go/vgi"
 
-	"github.com/your-org/vgi-hue/internal/serve"
+	"github.com/Query-farm/vgi-hue-go/internal/serve"
 )
 
 // recipes maps a recipe name to the function that builds its worker.

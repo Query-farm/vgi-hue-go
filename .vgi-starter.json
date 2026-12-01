@@ -14,6 +14,6 @@
     ".github/dependabot.yml"
   ],
   "name": "hue",
-  "repo": "your-org/vgi-hue",
+  "repo": "Query-farm/vgi-hue-go",
   "initialized": "2026-11-08"
 }

@@ -4,6 +4,10 @@
 
 Initial worker generated from the VGI starter template.
 
+- Protocol vgi.v3 3.4: vgi-go 0.42.0 → 0.44.2, vgi-rpc-go 0.37.0 → 0.38.1, Haybarn 2.0.0rc11 →
+  2.0.1rc3 (the released vgi extension rejects 3.3 workers). Go module path fixed from the
+  starter placeholder `github.com/your-org/vgi-hue` to `github.com/Query-farm/vgi-hue-go`
+  (also the catalog `source_url` and the image source label).
 - Colours, gradients and effects (same in all six ports; COLOR-SPEC-TS.md). `hue.main.lights`:
   `color_x`/`color_y` are now updatable (the xy is sent as is, `{"color":{"xy":..}}`; one
   coordinate alone keeps the other's current value). New columns `gradient_hex VARCHAR[]`,
