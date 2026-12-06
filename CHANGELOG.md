@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-12-06)
+
+- Dependency updates:
+  - Bump the actions group with 3 updates (#18)
+  - Bump the go group with 2 updates (#19)
+
 ## 0.1.0 (2026-12-01)
 
 Initial worker generated from the VGI starter template.
